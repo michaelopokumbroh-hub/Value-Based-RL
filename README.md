@@ -3,7 +3,7 @@
 ## Overview
 Implementation of Deep Q-Networks (DQN) for reinforcement learning tasks.
 
-## Tasks
+##Experiments
 | Task | Environment | Method | Result |
 |------|-------------|--------|--------|
 | Task 1 | CartPole-v1 | Vanilla DQN | Avg: 500/500 ✅ |
